@@ -16,3 +16,18 @@
    python -m venv .venv
    source .venv/bin/activate
    pip install -r requirements.txt
+2. Place provided artifacts in data/:
+   (i) data/industrial-safety-pdfs.zip
+   (ii) data/sources.json (mapping filename → {title, url})
+
+3. Run ingestion:
+   python src/ingest.py
+   
+4. Build embeddings and index:
+   python src/embed_index.py
+
+5. (Optional) Train tiny learned reranker using your 8 Qs file:
+   python src/eval_and_train.py
+
+6. Run API:
+   uvicorn src.api:app --host 0.0.0.0 --port 8000
