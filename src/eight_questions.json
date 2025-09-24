@@ -1,0 +1,67 @@
+[
+    {
+        "q": "What is the required guarding for rotating shafts?",
+        "expected_terms": [
+            "shaft",
+            "guard",
+            "rotating"
+        ]
+    },
+    {
+        "q": "What personal protective equipment (PPE) is recommended for welding?",
+        "expected_terms": [
+            "welding",
+            "ppe",
+            "welder",
+            "eye protection"
+        ]
+    },
+    {
+        "q": "Which ISO standard covers machine safety controls?",
+        "expected_terms": [
+            "iso 13849",
+            "pl",
+            "safety"
+        ]
+    },
+    {
+        "q": "What is a lockout-tagout procedure?",
+        "expected_terms": [
+            "lockout",
+            "tagout",
+            "energy isolation"
+        ]
+    },
+    {
+        "q": "How often should pressure vessels be inspected?",
+        "expected_terms": [
+            "pressure vessel",
+            "inspection",
+            "periodic"
+        ]
+    },
+    {
+        "q": "What are machine emergency stop requirements?",
+        "expected_terms": [
+            "emergency stop",
+            "e-stop",
+            "stop device"
+        ]
+    },
+    {
+        "q": "When is thermal relief required on piping?",
+        "expected_terms": [
+            "thermal relief",
+            "piping",
+            "temperature"
+        ]
+    },
+    {
+        "q": "How to calculate guard opening size to prevent finger access?",
+        "expected_terms": [
+            "opening size",
+            "finger",
+            "probe test"
+        ]
+    }
+]
